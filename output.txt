@@ -1,0 +1,67 @@
+════════════════════════════════════════════════════════════════════════
+  MOTORSPORT RACE STRATEGY OPTIMIZER — RESULTS
+════════════════════════════════════════════════════════════════════════
+  Track          : Silverstone Grand Prix Circuit
+  Total laps     : 52
+  Pit time loss  : 22.5s
+  Fuel burn      : 1.80 kg/lap  (effect: 0.030 s/kg)
+  Min compounds  : 2  |  Max stops: 3
+  Solver version : 1.0.0
+  Strategies     : 108 evaluated in 2.2449s
+
+  ★  OPTIMAL STRATEGY
+────────────────────────────────────────────────────────────────────────
+  Compound sequence : MEDIUM → MEDIUM → SOFT
+  Total race time   : 78:48.327  (4728.327 s)
+  Pit stops         : 2
+  Distinct compounds: 2  (MEDIUM, SOFT)
+
+  Stint breakdown:
+    #    Compound     Laps   From    To    Stint time
+    ──── ────────── ──────  ─────  ────  ────────────
+    1    MEDIUM         20  Lap  1  → 20      30:05.075
+    2    MEDIUM         20  Lap 21  → 40      30:03.995
+    3    SOFT           12  Lap 41  → 52      17:54.257
+
+  Pit in on lap(s)  : 20, 40
+
+────────────────────────────────────────────────────────────────────────
+  SAFETY CAR ANALYSIS
+────────────────────────────────────────────────────────────────────────
+  Safety car probability : 18%   (expected gap neutralisation ~2.7s)
+  Under SC, strategies with later first stops gain the most.
+
+────────────────────────────────────────────────────────────────────────
+  TOP 8 STRATEGIES
+────────────────────────────────────────────────────────────────────────
+  Rank  Compound sequence                        Total time       Gap  Stops
+  ───── ────────────────────────────────────── ────────────  ────────  ─────
+  #1    MEDIUM → MEDIUM → SOFT                    78:48.327     0.000s    2 stops
+  #2    MEDIUM → SOFT → MEDIUM                    78:48.660  +  0.333s    2 stops
+  #3    SOFT → MEDIUM → MEDIUM                    78:49.038  +  0.711s    2 stops
+  #4    HARD → MEDIUM                             78:50.990  +  2.663s    1 stop
+  #5    MEDIUM → HARD                             78:51.638  +  3.311s    1 stop
+  #6    MEDIUM → MEDIUM → SOFT → SOFT             78:51.675  +  3.349s    3 stops
+  #7    MEDIUM → SOFT → MEDIUM → SOFT             78:51.891  +  3.565s    3 stops
+  #8    HARD → MEDIUM → MEDIUM                    78:51.941  +  3.615s    2 stops
+
+────────────────────────────────────────────────────────────────────────
+  TYRE COMPOUND REFERENCE
+────────────────────────────────────────────────────────────────────────
+  Name          Base time   Deg rate  Deg exp  Cliff lap  Cliff pen
+  ────────── ──────────── ────────── ──────── ────────── ──────────
+  SOFT           1:28.200    0.1300s     1.30   Lap 20        2.80s
+  MEDIUM         1:28.950    0.0800s     1.18   Lap 33        1.90s
+  HARD           1:29.900    0.0420s     1.08   Lap 50        1.10s
+
+────────────────────────────────────────────────────────────────────────
+  LAP-TIME DEGRADATION PREVIEW  (Optimal stints, no fuel effect)
+────────────────────────────────────────────────────────────────────────
+  Compound    Lap+0   Lap+5   Lap+10  Lap+15  Lap+20  Lap+25  Lap+30
+  ─────────────────────────────────────────────────────────────────────────
+  MEDIUM      1:28.950  1:29.484  1:30.161  1:30.904  1:31.694  1:32.520  1:33.377
+  SOFT        1:28.200  1:29.253  1:30.794  1:32.594  1:37.387  1:53.536  2:09.819
+
+════════════════════════════════════════════════════════════════════════
+  End of Report
+════════════════════════════════════════════════════════════════════════

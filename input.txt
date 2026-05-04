@@ -1,0 +1,25 @@
+# ═══════════════════════════════════════════════════════════════════════
+#  RACE STRATEGY OPTIMIZER — INPUT CONFIGURATION
+#  Motorsport Hackathon Challenge
+#
+#  Sections are declared as [SECTION_NAME].
+#  Lines beginning with '#' and blank lines are ignored.
+# ═══════════════════════════════════════════════════════════════════════
+
+[RACE_CONFIG]
+
+track_name              : Silverstone Grand Prix Circuit
+total_laps              : 52
+pit_stop_time_loss      : 22.5
+fuel_burn_per_lap       : 1.8
+fuel_load_effect        : 0.030
+safety_car_probability  : 0.18
+min_compounds_used      : 2
+max_pit_stops           : 3
+
+[TYRE_COMPOUNDS]
+
+# NAME    | base_time | deg_rate | deg_exp | max_laps | cliff_penalty
+SOFT      | 1:28.200  | 0.130    | 1.30    | 20       | 2.80
+MEDIUM    | 1:28.950  | 0.080    | 1.18    | 33       | 1.90
+HARD      | 1:29.900  | 0.042    | 1.08    | 50       | 1.10
